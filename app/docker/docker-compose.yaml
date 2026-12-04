@@ -1,6 +1,6 @@
 services:
   lunatv-enhanced-core-fnos:
-    image: ghcr.nju.edu.cn/szemeng76/lunatv:latest
+    image: lisazhu/lunatv:latest
     container_name: lunatv-enhanced-core-fnos
     restart: always
     ports:
