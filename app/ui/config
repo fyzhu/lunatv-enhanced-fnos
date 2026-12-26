@@ -1,11 +1,11 @@
 {
     ".url": {
         "lunatv-enhanced.Application": {
-            "title": "LunaTV Enhanced Edition",
+            "title": "LunaTV Enhanced",
             "icon": "images/icon_{0}.png",
             "type": "url",
             "protocol": "http",
-            "port": "808",
+            "port": "8964",
             "url": "/"
         }
     }

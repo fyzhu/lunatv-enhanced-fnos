@@ -7,5 +7,5 @@ source                = thirdparty
 maintainer            = SzeMeng76
 distributor           = fyzhu
 desktop_uidir         = ui
-service_port          = 808
+service_port          = 8964
 desktop_applaunchname = lunatv-enhanced.Application
